@@ -164,7 +164,8 @@ TextureImporter:
     edges: []
     weights: []
     secondaryTextures: []
-    nameFileIdTable: {}
+    nameFileIdTable:
+      TheDreamerCardDeck(161 x 207 px) (1)_0: -1170511288417324470
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 

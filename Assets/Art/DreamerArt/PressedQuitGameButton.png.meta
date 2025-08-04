@@ -164,7 +164,8 @@ TextureImporter:
     edges: []
     weights: []
     secondaryTextures: []
-    nameFileIdTable: {}
+    nameFileIdTable:
+      PressedQuitGameButton_0: -3022949079852938526
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 

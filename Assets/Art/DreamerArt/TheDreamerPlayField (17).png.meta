@@ -164,7 +164,8 @@ TextureImporter:
     edges: []
     weights: []
     secondaryTextures: []
-    nameFileIdTable: {}
+    nameFileIdTable:
+      TheDreamerPlayField (17)_0: 6124969105803084907
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 

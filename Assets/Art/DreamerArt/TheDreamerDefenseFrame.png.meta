@@ -164,7 +164,8 @@ TextureImporter:
     edges: []
     weights: []
     secondaryTextures: []
-    nameFileIdTable: {}
+    nameFileIdTable:
+      TheDreamerDefenseFrame_0: 5008555142183539998
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 

@@ -164,7 +164,8 @@ TextureImporter:
     edges: []
     weights: []
     secondaryTextures: []
-    nameFileIdTable: {}
+    nameFileIdTable:
+      SmallTheDreamerCardBack (200 x 300 px)_0: -3919299389320543320
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 
